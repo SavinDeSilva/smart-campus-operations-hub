@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@emnapi/core": "1.10.0",
+    "@emnapi/runtime": "1.10.0",
     "@tailwindcss/vite": "^4.2.4",
     "axios": "^1.15.1",
     "clsx": "^2.1.1",
