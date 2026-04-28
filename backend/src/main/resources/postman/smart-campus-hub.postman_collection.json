@@ -1,0 +1,32 @@
+{
+  "info": {
+    "name": "Smart Campus Operations Hub API",
+    "_postman_id": "6f6f8f4e-235f-4d1f-8fce-5527f0f2a781",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/api/public/health", "host": ["{{baseUrl}}"], "path": ["api","public","health"] } }
+    },
+    {
+      "name": "Current User",
+      "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/api/auth/me", "host": ["{{baseUrl}}"], "path": ["api","auth","me"] } }
+    },
+    {
+      "name": "List Resources",
+      "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/api/resources", "host": ["{{baseUrl}}"], "path": ["api","resources"] } }
+    },
+    {
+      "name": "Create Booking",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"resourceId\": 1,\n  \"date\": \"2026-05-05\",\n  \"startTime\": \"10:00\",\n  \"endTime\": \"11:00\",\n  \"purpose\": \"Seminar\",\n  \"attendees\": 20\n}" },
+        "url": { "raw": "{{baseUrl}}/api/bookings", "host": ["{{baseUrl}}"], "path": ["api","bookings"] }
+      }
+    }
+  ],
+  "variable": [{ "key": "baseUrl", "value": "http://localhost:8080" }]
+}
+
